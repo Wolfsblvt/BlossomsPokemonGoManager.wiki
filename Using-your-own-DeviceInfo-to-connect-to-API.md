@@ -29,4 +29,7 @@ And in the second app:
 ![Android ID](https://lh6.ggpht.com/0gvmUFEJdgK0UVTGsJzWf6JFgv4Jb-o1TplLxz3SoTRLd1ODDbqlWCIav3tn26Oekw=h310-rw)
 
 ##iOS
-For iOS we can get this info in Settings -> General -> About/Info:
+For iOS you can get this info in Settings -> General -> About/Info
+
+#Configure
+After you have all the information in hands, go to "config.json" file e fill them in the deviceInfo group (the tags is inside parenthesis above) and then make sure deviceInfo.useCustom is set to "**true**".
