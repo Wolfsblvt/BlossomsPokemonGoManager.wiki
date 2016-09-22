@@ -1,6 +1,7 @@
 #Introduction
 When connecting to the Pokemon Go servers, the PogoBot API uses a default DeviceInfo to make all the requests using your account. So, it's easy for Niantic to know all the players that are using a third-party software to connect to Pokemon Go, what according to ToS is illegal and passive of ban.
-What we made now is offer an option to you configure the DeviceInfo of your own cellphone, in order to mask the requests, and reducing even more a chance of ban.
+What we made now is offer an option to you configure the DeviceInfo of your own cellphone, in order to mask the requests, and reducing even more a chance of a ban.
+**This functionality is available after release version 0.1.3!**
 
 #So how to obtain the DeviceInfo of my phone?
 In order to get the proper infos about your phone, you have to use some apps to help do this.
