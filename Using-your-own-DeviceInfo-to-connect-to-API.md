@@ -30,56 +30,61 @@ And in the second app:
 ![Android ID](https://lh6.ggpht.com/0gvmUFEJdgK0UVTGsJzWf6JFgv4Jb-o1TplLxz3SoTRLd1ODDbqlWCIav3tn26Oekw=h310-rw)
 
 ##iOS
-For iOS you can get this info in Settings -> General -> About/Info
-Once on iOS this info can be a little trick to obtain, here follows the default DeviceInfo used by PogoAPI, that is based on iOS (apparently an iPad):
-`"custom": {
-            "android": {
-                "bootloader": "",
-                "boardName": ""
-            },
-            "device": {
-                "modelIdentifier": "",
-                "modelBoot": "iPad4,9",
-                "model": "iPad",
-                "id": "3562002a3ec39ccf64eff96879219ad1",
-                "brand": "iPhone OS"
-            },
-            "firmware": {
-                "fingerprint": "",
-                "type": "9.3.1",
-                "brand": "Apple",
-                "tags": ""
-            },
-            "hardware": {
-                "model": "J87mAP",
-                "manufacturer": "Apple"
-            }`
+For iOS you can get this info in Settings -> General -> About/Info  
+Once on iOS this info can be a little trick to obtain, here follows the default DeviceInfo used by PogoAPI, that is based on iOS (apparently an iPad):  
+```json
+"custom": {
+    "android": {
+        "bootloader": "",
+        "boardName": ""
+    },
+    "device": {
+        "modelIdentifier": "",
+        "modelBoot": "iPad4,9",
+        "model": "iPad",
+        "id": "3562002a3ec39ccf64eff96879219ad1",
+        "brand": "iPhone OS"
+    },
+    "firmware": {
+        "fingerprint": "",
+        "type": "9.3.1",
+        "brand": "Apple",
+        "tags": ""
+    },
+    "hardware": {
+        "model": "J87mAP",
+        "manufacturer": "Apple"
+    }
+}
+```
 
 #Configure
-After you have all the information in hands, go to file "config.json" e fill them in the deviceInfo group and make sure that deviceInfo.useCustom is set to **"true"**. Here follows the skeleton of the deviceInfo tag:
-`"deviceInfo": {
-        "useCustom": true,
-        "custom": {
-            "android": {
-                "bootloader": "",
-                "boardName": ""
-            },
-            "device": {
-                "modelIdentifier": "",
-                "modelBoot": "",
-                "model": "",
-                "id": "",
-                "brand": ""
-            },
-            "firmware": {
-                "fingerprint": "",
-                "type": "",
-                "brand": "",
-                "tags": ""
-            },
-            "hardware": {
-                "model": "",
-                "manufacturer": ""
-            }
+After you have all the information in hands, go to file "config.json" e fill them in the deviceInfo group and make sure that deviceInfo.useCustom is set to **"true"**. Here follows the skeleton of the deviceInfo tag:  
+```json
+"deviceInfo": {
+    "useCustom": true,
+    "custom": {
+        "android": {
+            "bootloader": "",
+            "boardName": ""
+        },
+        "device": {
+            "modelIdentifier": "",
+            "modelBoot": "",
+            "model": "",
+            "id": "",
+            "brand": ""
+        },
+        "firmware": {
+            "fingerprint": "",
+            "type": "",
+            "brand": "",
+            "tags": ""
+        },
+        "hardware": {
+            "model": "",
+            "manufacturer": ""
         }
-    }`
+    }
+}
+```
