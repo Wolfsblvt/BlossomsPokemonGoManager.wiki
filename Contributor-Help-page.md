@@ -46,5 +46,5 @@ Whoa, that's a cool thing. If one issue should be fixed by dev XY, add him. He c
 
 
 ## Milestones
-Milestones will be defined by @Blossom, the owner of this tool, or the team together. They are usually new releases. When the nex release is set (we should not set dates, just release numbers), we have to order issues and PRs that should be included there and set the milestone.  
+Milestones will be defined by @Wolfsblvt, the owner of this tool, or the team together. They are usually new releases. When the next release is set (we should not set dates, just release numbers), we have to order issues and PRs that should be included there and set the milestone.  
 A release can't be released if there are still open issues or PRs for it. If an issue or PR should be changed to a later milestone, talk with the other devs on Discord.
