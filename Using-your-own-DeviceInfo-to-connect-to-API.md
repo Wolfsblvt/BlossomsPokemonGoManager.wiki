@@ -30,8 +30,9 @@ And in the second app:
 ![Android ID](https://lh6.ggpht.com/0gvmUFEJdgK0UVTGsJzWf6JFgv4Jb-o1TplLxz3SoTRLd1ODDbqlWCIav3tn26Oekw=h310-rw)
 
 ##iOS
-For iOS you can get this info in Settings -> General -> About/Info  
-Once on iOS this info can be a little trick to obtain, here follows the default DeviceInfo used by PogoAPI, that is based on iOS (apparently an iPad):  
+For iOS you can get this info in Settings -> General -> About/Info and with the contribution of user [@pat15312](https://github.com/pat15312), there is an app to help this: 
+* "Lirium Device Info Lite - System Monitor". This is free to download from the App Store.
+Once on iOS this info can be a little trick to obtain, here follows the default DeviceInfo used by PogoAPI, that is based on iOS (Warning: this default DeviceInfo may change from version to version of PogoAPI):  
 ```json
 "custom": {
     "android": {
@@ -40,19 +41,19 @@ Once on iOS this info can be a little trick to obtain, here follows the default 
     },
     "device": {
         "modelIdentifier": "",
-        "modelBoot": "iPad4,9",
-        "model": "iPad",
-        "id": "3562002a3ec39ccf64eff96879219ad1",
-        "brand": "iPhone OS"
+        "modelBoot": "iPhone5,3",
+        "model": "iPhone",
+        "id": "8989eff7a137254d3d1d1e9d7fb83905",
+        "brand": "Apple"
     },
     "firmware": {
         "fingerprint": "",
-        "type": "9.3.1",
-        "brand": "Apple",
+        "type": "8.1.2",
+        "brand": "iPhone OS",
         "tags": ""
     },
     "hardware": {
-        "model": "J87mAP",
+        "model": "N48AP",
         "manufacturer": "Apple"
     }
 }
