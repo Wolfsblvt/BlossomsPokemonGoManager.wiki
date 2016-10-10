@@ -10,7 +10,7 @@ For Android we gonna need 2 apps:
 * [Build Info](https://play.google.com/store/apps/details?id=omorapps.build_info)
 * [Quick Device Info/IDs](https://play.google.com/store/apps/details?id=com.appzdevelopers.anddevinfof)
 
-You have to note down the following info in Build Info:  
+Below, ALL CAPS is the word to look for in the apps, and in the brackets is where to put your info in the config.json. (i.e. BOARD (android.boardName) means find 'BOARD' in the app, and copy the information show there into android -> boardName): 
 
 - BOARD (android.boardName)
 - BOOTLOADER (android.bootloader)
