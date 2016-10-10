@@ -12,7 +12,7 @@ For Android we gonna need 2 apps:
 
 You have to note down the following info in Build Info:  
 
-- BOARD (android.board)
+- BOARD (android.boardName)
 - BOOTLOADER (android.bootloader)
 - BRAND (firmware.brand)
 - FINGERPRINT (firmware.fingerprint)
@@ -28,6 +28,8 @@ You have to note down the following info in Build Info:
 And in the second app:  
 - Android ID (device.id)  
 ![Android ID](https://lh6.ggpht.com/0gvmUFEJdgK0UVTGsJzWf6JFgv4Jb-o1TplLxz3SoTRLd1ODDbqlWCIav3tn26Oekw=h310-rw)
+
+Apparently, "device.modelBoot" is always "qcom" for Android phones. If someone knows something different, please issue.
 
 ##iOS
 For iOS you can get this info in Settings -> General -> About/Info and with the contribution of user [@pat15312](https://github.com/pat15312), there is an app to help this: 
