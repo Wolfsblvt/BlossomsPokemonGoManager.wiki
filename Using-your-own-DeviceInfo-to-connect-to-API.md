@@ -7,8 +7,8 @@ What we made now is offer an option to you configure the DeviceInfo of your own 
 In order to get the proper infos about your phone, you have to use some apps to help do this.
 ##Android
 For Android we gonna need 2 apps: 
-* [Build Info](https://play.google.com/store/apps/details?id=omorapps.build_inf)
-* [Quick Device Info/IDs](https://play.google.com/store/apps/details?id=com.appzdevelopers.anddevinfo)
+* [Build Info](https://play.google.com/store/apps/details?id=omorapps.build_info)
+* [Quick Device Info/IDs](https://play.google.com/store/apps/details?id=com.appzdevelopers.anddevinfof)
 
 You have to note down the following info in Build Info:  
 
