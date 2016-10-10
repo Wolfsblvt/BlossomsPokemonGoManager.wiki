@@ -14,7 +14,7 @@ You have to note down the following info in Build Info:
 
 - BOARD (android.board)
 - BOOTLOADER (android.bootloader)
-- BRAND (device.brand)
+- BRAND (firmware.brand)
 - FINGERPRINT (firmware.fingerprint)
 - HARDWARE (hardware.model)
 - MANUFACTURER (hardware.manufacturer)
