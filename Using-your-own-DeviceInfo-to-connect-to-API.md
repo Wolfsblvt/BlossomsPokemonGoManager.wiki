@@ -1,10 +1,10 @@
 #Introduction
 When connecting to the Pokemon Go servers, the PogoBot API uses a default DeviceInfo to make all the requests using your account. So, it's easy for Niantic to know all the players that are using a third-party software to connect to Pokemon Go, what according to ToS is illegal and passive of ban.
-What we made now is offer an option to you configure the DeviceInfo of your own cellphone, in order to mask the requests, and reducing even more a chance of a ban.  
+What we made now is offer an option to you configure the DeviceInfo of your own cellphone, in order to mask the requests, and reducing, even more, a chance of a ban.  
 **This functionality is available after release version 0.1.3!**
 
 #So how to obtain the DeviceInfo of my phone?
-In order to get the proper infos about your phone, you have to use some apps to help do this.
+In order to get the proper info about your phone, you have to use some apps to help do this.
 ##Android
 For Android we gonna need 2 apps: 
 * [Build Info](https://play.google.com/store/apps/details?id=omorapps.build_info)
@@ -32,9 +32,12 @@ And in the second app:
 Apparently, "device.modelBoot" is always "qcom" for Android phones. If someone knows something different, please issue.
 
 ##iOS
-For iOS you can get this info in Settings -> General -> About/Info and with the contribution of user [@pat15312](https://github.com/pat15312), there is an app to help this: 
-* "Lirium Device Info Lite - System Monitor". This is free to download from the App Store.
-Once on iOS this info can be a little trick to obtain, here follows the default DeviceInfo used by PogoAPI, that is based on iOS (Warning: this default DeviceInfo may change from version to version of PogoAPI):  
+For iOS you can get this info in Settings -> General -> About/Info and with the contribution of the users [@pat15312](https://github.com/pat15312) and [@Addict](https://github.com/just-Addict), there are two apps to help this: 
+* Lirium Device Info Lite - System Monitor
+* SystemDevice  
+
+The Device ID, or UDID as it is called, can be found on the summary screen of your phone on iTunes. Open iTunes, go to the summary screen of your phone and click on the "Serial Number" label, it will then show your UDID or Device ID. repeated clicking rolls through the various ID's, right-click to copy such as ECID and the Model Identifier.  
+Once on iOS, this info can be a little trick to obtain, here follows the default DeviceInfo used by PogoAPI, that is based on iOS (Warning: this default DeviceInfo may change from version to version of PogoAPI):  
 ```json
 "custom": {
     "android": {
